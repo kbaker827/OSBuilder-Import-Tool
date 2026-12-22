@@ -1,7 +1,5 @@
 # OSBuilder-Import-Tool
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 The purpose of this tool is to import OSBuilds and OSMedia created using David Segura's OSDBuilder module into SCCM. It's primary functions are as follows:
 1. Copy the OSBuild/OSMedia into the correct content shares (wim file and optionally OS Upgrade Packages)
 2. Import the OSBuild/OSMedia into SCCM Operating System Images (Optionally import OS Upgrade Package)
